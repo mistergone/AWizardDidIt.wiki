@@ -1,7 +1,7 @@
 # A Wizard Did It!
 _A Minecraft (Spigot) Plugin That Makes Magic Happen!_
 
-## How it works…
+# How it works…
 With **AWizardDidIt**, the players can become the powerful wizards who can wield great sorcery and ruin all kinds of stuff. With a **Magic Wand**, anything is possible!
 
 **AWizardDidIt** works in three ways:
@@ -10,5 +10,21 @@ With **AWizardDidIt**, the players can become the powerful wizards who can wield
 - **Magic Tools**, which are empowered to work better than their normal counterparts
 
 Some of these are also fueled by **Wizard Power**, a resource which is spent to enact magical effects.
+
+# Getting started
+First, you’ll need a Magic Wand!
+
+## Magic Wand
+First, get yourself a chest, and put Redstone in the 9 spaces on the left in this pattern:
+![Magic Wand Pattern](https://mistergone.github.io/AWizardDidIt/img/magic-wand-pattern.png)
+
+Then, take a **Stick** - a single stick! - and swing it at the chest. You should be informed of your new status as a Wizard, and your stick should now be a glowing **Magic Wand**! The **Redstone** in the chest, however, will be consumed by the magic!
+
+# Next Steps
+Now you're ready for the big times!
+- **Explore [the Magic Patterns](https://github.com/mistergone/AWizardDidIt/wiki/Magic-Patterns)**
+
+
+
 
 
