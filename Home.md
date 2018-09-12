@@ -24,6 +24,7 @@ Then, take a **Stick** - a single stick! - and swing it at the chest. You should
 # Next Steps
 Now you're ready for the big times!
 - **Explore [the Magic Patterns](https://github.com/mistergone/AWizardDidIt/wiki/Magic-Patterns)**
+- **Explore [the Magic Spells](https://github.com/mistergone/AWizardDidIt/wiki/Magic-Spells)**
 
 
 
