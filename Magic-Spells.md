@@ -8,7 +8,7 @@ Most spells cost some amount of Wizard Power, and that amount is subject to chan
 By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance.
 
 ## Grass Cutter
-By holding **Wheat Seeds** in your off hand while swinging a **Magic Wand**, you can invoke **Grass Cutter**, which will cut all the grass near your feet.
+By holding **Wheat Seeds** in your off hand while swinging a **Magic Wand**, you can invoke **Grass Cutter**, which will cut all the grass near your feet... __just like a wizard does it!__
 
 **Grass Cutter** costs no Wizard Power to use!
 
