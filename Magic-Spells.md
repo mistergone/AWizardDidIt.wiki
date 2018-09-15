@@ -5,17 +5,16 @@
 ## Cloud Rider
 By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance.
 
-**Cloud Rider** costs Wizard Power to use.
-
 ## Grass Cutter
 By holding **Wheat Seeds** in your off hand while swinging a **Magic Wand**, you can invoke **Grass Cutter**, which will cut all the grass near your feet.
 
 **Grass Cutter** costs no Wizard Power to use!
 
+## Holy Diver
+By holding one or more **Nautilus Shell** in your off hand and swinging a **Magic Wand**, you can invoke **Holy Diver**, which only works if your head is underwater. When invoked, **Holy Diver** propels you forward in the water and gives you a temporary effect of Dolphin's Grace! Plus, if you have enough Wizard Power, the spell will refill your breath.
+
 ## Incinerate
 By holding one or more **Firework Stars** in your off hand and swinging a **Magic Wand**, you can cause a monster to burst into flame! You must be aiming at the monster when invoking the spell, and - as a warning - the monster will know you did it!
-
-**Incinerate** costs Wizard Power to use.
 
 ## Mighty Leap
 By holding one or more **Slime Balls** in your off hand and swinging a **Magic Wand**, you'll invoke **Mighty Leap**, which will let you perform a big jump! If you hold only a single **Slime Ball**, you'll make jump that's bigger than a normal jump. The more **Slime Balls** you hold, the mightier the leap! If you hold a full stack of 64 **Slime Balls**... well, try it out!
@@ -24,7 +23,11 @@ Lucky for you, **Mighty Leap** comes with protection. When you would take damage
 
 **Mighty Leap** costs Wizard Power to use, and the protection from falling damage costs Wizard Power when it occurs. The more damage the fall would cause, the more Wizard Power it costs to protect you!
 
+## Road to Nowhere
+By holding a **Shovel** in your off hand and swinging a **Magic Wand**, you'll invoke **Road to Nowhere**. If you targeted dirt or a grass block, it'll turn into a path! If you target a path, it'll turn into a grass block!
+
+## Thunderhorse
+By holding a **Saddle** in your off hand and swinging a **Magic Wand**, you'll invoke **Thunderhorse**, summoning forth the legendary Thunderhorse and placing yourself on her saddle! You can then ride Thunderhorse as long as you wish. Once you dismount, however, Thunderhorse disappears back from whence she came!
+
 ## Toll of Madness
 By holding a **Phantom Membrane** in your off hand and swinging a **Magic Wand**, you'll invoke **Toll of Madness**, which will cause a monster you're pointing at to attack another nearby monster! What fun!
-
-**Toll of Madness** costs Wizard Power to use.
