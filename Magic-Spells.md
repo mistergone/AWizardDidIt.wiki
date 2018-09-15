@@ -2,6 +2,8 @@
 
 **Magic Spells** are invoked by having a **Reagent** in your off hand while waving (activating) a **Magic Wand** in your main hand. Then, the spell will be let loose!
 
+Most spells cost some amount of Wizard Power, which is subject to change while the plugin is under development. Currently, Wizard Power comes back when you gain XP. There'll be more ways to gain Wizard Power in the future, so stay tuned.
+
 ## Cloud Rider
 By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance.
 
