@@ -7,6 +7,9 @@ Most spells cost some amount of Wizard Power, and that amount is subject to chan
 ## Cloud Rider
 By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance.
 
+## Freeze Over
+By holding **Snow Balls** in your off hand while swinging a **Magic Wand**, you can invoke **Freeze Over**, which will freeze the surface of water (assuming you're pointing your wand at the surface of water).
+
 ## Grass Cutter
 By holding **Wheat Seeds** in your off hand while swinging a **Magic Wand**, you can invoke **Grass Cutter**, which will cut all the grass near your feet... __just like a wizard does it!__
 
