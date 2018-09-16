@@ -3,7 +3,7 @@ Magic Patterns can be placed in chests to invoke magical effects. By placing the
 
 Please note that all patterns must be placed in the nine squares on left side of the inventory of a single chest, and each stack must contain only one of the item.
 
-##Wizard Axe
+## Wizard Axe
 A **Wizard Axe** is an improved axe which can fell whole trees with a single swing! When breaking a log, the magic of the axe courses up the tree, removing the rest of the logs in the trunk and any leaves adjacent to the trunk!
 Holding Shift when using the **Wizard Axe** will hold in the magic, causing it to work like a normal axe.
 
