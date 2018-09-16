@@ -16,7 +16,7 @@ By holding **Wheat Seeds** in your off hand while swinging a **Magic Wand**, you
 **Grass Cutter** costs no Wizard Power to use!
 
 ## Holy Diver
-By holding one or more **Nautilus Shell** in your off hand and swinging a **Magic Wand**, you can invoke **Holy Diver**, which only works if your head is underwater. When invoked, **Holy Diver** propels you forward in the water and gives you a temporary effect of Dolphin's Grace! Plus, if you have enough Wizard Power, the spell will refill your breath.
+By holding one or more **Tropical Fish** in your off hand and swinging a **Magic Wand**, you can invoke **Holy Diver**, which only works if your head is underwater. When invoked, **Holy Diver** propels you forward in the water and gives you a temporary effect of Dolphin's Grace! Plus, if you have enough Wizard Power, the spell will refill your breath.
 
 ## Incinerate
 By holding one or more **Firework Stars** in your off hand and swinging a **Magic Wand**, you can cause a monster to burst into flame! You must be aiming at the monster when invoking the spell, and - as a warning - the monster will know you did it!
