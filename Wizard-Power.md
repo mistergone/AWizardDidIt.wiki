@@ -9,6 +9,6 @@ There are several ways to regain Wizard Power:
 - Whenever a Wizard gains XP, they also gain that many Wizard Points.
 - Whenever a Wizard's food bar recovers, they also gain a small amount of Wizard Points.
 - Whenever a Wizard drinks a Potion (water doesn't count!), they regain **50** Wizard Points.
-- [Wizard Food](Wizard Food) restores Wizard Points.
+- [Wizard Food](https://mistergone.github.io/AWizardDidIt/Magic-Food) restores Wizard Points.
 - [Hunger for Power](https://github.com/mistergone/AWizardDidIt/wiki/Magic-Spells#holy-diver) restores Wizard Points.
 
