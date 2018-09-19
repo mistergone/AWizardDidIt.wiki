@@ -18,8 +18,13 @@ By holding **Wheat Seeds** in your off hand while swinging a **Magic Wand**, you
 ## Holy Diver
 By holding one or more **Tropical Fish** in your off hand and swinging a **Magic Wand**, you can invoke **Holy Diver**, which only works if your head is underwater. When invoked, **Holy Diver** propels you forward in the water and gives you a temporary effect of Dolphin's Grace! Plus, if you have enough Wizard Power, the spell will refill your breath.
 
+## Hunger for Power
+By holding either **Rotten Flesh** or **Bone** in your off hand and swinging a **Magic Wand**, you can invoke **Hunger for Power**, regaining Wizard Power at personal cost!
+
+**Bone** invokes a version of **Hunger for Power** that drains Experience Points in exchange for Wizard Power. **Rotten Flesh** invokes a version of **Hunger for Power** that drains Health in exchange for Wizard Power.
+
 ## Incinerate
-By holding one or more **Firework Stars** in your off hand and swinging a **Magic Wand**, you can cause a monster to burst into flame! You must be aiming at the monster when invoking the spell, and - as a warning - the monster will know you did it!
+By holding one or more **Firework Stars** in your off hand and swinging a **Magic Wand**, you will fling a fiery ball. If the ball makes contact with a living being, it will do considerable damage and set the being on fire.
 
 ## Mighty Leap
 By holding one or more **Slime Balls** in your off hand and swinging a **Magic Wand**, you'll invoke **Mighty Leap**, which will let you perform a big jump! If you hold only a single **Slime Ball**, you'll make jump that's bigger than a normal jump. The more **Slime Balls** you hold, the mightier the leap! If you hold a full stack of 64 **Slime Balls**... well, try it out!
