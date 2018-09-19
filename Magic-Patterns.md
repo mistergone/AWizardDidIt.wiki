@@ -11,7 +11,12 @@ Here’s the pattern for **Wizard Axe**:
 
 ![Magic Axe Pattern](https://mistergone.github.io/AWizardDidIt/img/magic-axe-pattern.png)
 
-After invoking **Wizard Axe** on the chest, the Redstone will be consumed.
+After invoking **Wizard Axe** on the chest, the **Glowstone Dust** will be consumed.
+
+## Wizard Food
+**Wizard Food** turns the items in the chest into special food that restores Wizard Power!
+
+Check out the **[Wizard Food page](https://mistergone.github.io/AWizardDidIt/Magic-Food)** for more information.
 
 ## Wizard Hoe
 A **Wizard Hoe** is an improved version of the normal hoe. While holding the Wizard Hoe in your main hand and seeds (or carrots or potatoes) in your off hand, you can right-click on farmland, and the seeds (or carrots or potatoes) will be planted in every block of farmland in front of you, stretching out to as many as 20 blocks!
@@ -20,7 +25,7 @@ If, instead, you right-click on crops in the ground, the Wizard Hoe will break t
 
 ![Wizard Hoe Pattern](https://mistergone.github.io/AWizardDidIt/img/magic-hoe-pattern.png)
 
-After invoking **Wizard Hoe** on the chest, the **Redstone** will be consumed.
+After invoking **Wizard Hoe** on the chest, the **Glowstone Dust** will be consumed.
 
 
 ## Wizard Shovel
@@ -39,7 +44,7 @@ Here’s the pattern for **Wizard Shovel**:
 
 ![Magic Shovel Pattern](https://mistergone.github.io/AWizardDidIt/img/magic-shovel-pattern.png)
 
-After invoking **Wizard Shovel** on the chest, the Redstone will be consumed.
+After invoking **Wizard Shovel** on the chest, the Glowstone Dust will be consumed.
 
 ## Wizard Pick
 A **Wizard Pick** is an improved version of the normal pick. When used to remove a block, it will remove any of the blocks adjacent to it (including diagonally) which are of the same type. **Wizard Pick** also treats all stone types (Stone, Granite, Andesite, Diorite, and Cobblestone) as the same type for this purpose, so breaking one of those types will break the others.
@@ -58,4 +63,4 @@ Here’s the pattern for **Wizard Pick**:
 
 ![Wizard Pick Pattern](https://mistergone.github.io/AWizardDidIt/img/magic-pick-pattern.png)
 
-After invoking **Wizard Pick** on the chest, the **Redstone** will be consumed.
+After invoking **Wizard Pick** on the chest, the **Glowstone Dust** will be consumed.
