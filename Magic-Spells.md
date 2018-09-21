@@ -36,6 +36,9 @@ Lucky for you, **Mighty Leap** comes with protection. When you would take damage
 ## Road to Nowhere
 By holding a **Shovel** in your off hand and swinging a **Magic Wand**, you'll invoke **Road to Nowhere**. If you targeted dirt or a grass block, it'll turn into a path! If you target a path, it'll turn into a grass block!
 
+## Rusalka's Touch
+By holding a **Bucket** or **Water Bucket** in your off hand and swinging a **Magic Wand**, you'll invoke **Rusalka's Touch**. If you hold an empty **Bucket** and are targeting water, that water block and several water blocks beyond it will be sucked into oblivion! Of course, given that water flows, they may fill right back in. If you hold a **Water Bucket** and are targeting water (even flowing water), the water will attempt to fill out nearby spaces and even out any flowing water. It may take several uses to make an area of water appear still.
+
 ## Thunderhorse
 By holding a **Saddle** in your off hand and swinging a **Magic Wand**, you'll invoke **Thunderhorse**, summoning forth the legendary Thunderhorse and placing yourself on her saddle! You can then ride Thunderhorse as long as you wish. Once you dismount, however, Thunderhorse disappears back from whence she came!
 
