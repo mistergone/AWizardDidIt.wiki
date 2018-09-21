@@ -3,6 +3,24 @@ Magic Patterns can be placed in chests to invoke magical effects. By placing the
 
 Please note that all patterns must be placed in the nine squares on left side of the inventory of a single chest, and each stack must contain only one of the item.
 
+## Font of Power
+**Font of Power** restores Wizard Power by consuming **Glowstone Dust**. The pattern of 8 **Glowstone Dust** will restore 100 Wizard Power.
+
+![Font of Power Pattern](https://mistergone.github.io/AWizardDidIt/img/font-of-power-pattern.png)
+
+## Sorting Chest
+**Sorting Chest** can sort all those piles of items into nearby chests! When using the pattern, you can fill the remaining 18 spaces in the chest (those spaces not taken up by the pattern) with any items you want to be sorted and stored.
+
+When you invoke **Sorting Chest**, the magic of the chest looks at all blocks within a horizontal radius of 20 blocks and a vertical radius of 10 blocks. To sort items, though, you must tell the magic where to put items. By placing a **Chest**, then placing an **Item Frame** in the space directly above it, you let the magic know to place items in that **Chest** if they match the item in the **Item Frame**
+
+If that sounds confusing, check out this example:
+![Sorting Chest Example](https://mistergone.github.io/AWizardDidIt/img/sorting-chest-example.png)
+
+Those chests are ready to have items sorted into them!
+
+Here's the pattern for **Sorting Chest**. Remember, the empty spaces in this image can be filled with the items you'd like to be sorted!
+![Sorting Chest Pattern](https://mistergone.github.io/AWizardDidIt/img/sorting-chest-pattern.png)
+
 ## Wizard Axe
 A **Wizard Axe** is an improved axe which can fell whole trees with a single swing! When breaking a log, the magic of the axe courses up the tree, removing the rest of the logs in the trunk and any leaves adjacent to the trunk!
 Holding Shift when using the **Wizard Axe** will hold in the magic, causing it to work like a normal axe.
