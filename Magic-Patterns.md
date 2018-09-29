@@ -21,6 +21,9 @@ Those chests are ready to have items sorted into them!
 Here's the pattern for **Sorting Chest**. Remember, the empty spaces in this image can be filled with the items you'd like to be sorted!
 ![Sorting Chest Pattern](https://mistergone.github.io/AWizardDidIt/img/sorting-chest-pattern.png)
 
+## Unseen Architect
+By invoking your Unseen Assistant, you can copy or move an existing structure in another location! The mechanics of this are explained fully on the **[Unseen Assistant page](https://mistergone.github.io/AWizardDidIt/Unseen-Assistant)**, including the pattern for **Unseen Architect**.
+
 ## Wizard Axe
 A **Wizard Axe** is an improved axe which can fell whole trees with a single swing! When breaking a log, the magic of the axe courses up the tree, removing the rest of the logs in the trunk and any leaves adjacent to the trunk!
 Holding Shift when using the **Wizard Axe** will hold in the magic, causing it to work like a normal axe.
