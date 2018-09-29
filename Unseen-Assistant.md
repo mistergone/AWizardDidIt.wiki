@@ -33,14 +33,18 @@ Does that sound complicated? Wait until you get to how directions work for the `
 These two commands will define the signs that outline the structure that will be copied or moved by the other commands. If you wish to remove a project, destroy both signs. If you want to change the structure of a project, just create a new `point1` or `point2` sign.
 
 ### `clone`
-The `clone` command is how a structure can be copied to a new location. When cloned, the structure is placed diagonally from the point of the `clone` sign (with the clone sign being the bottom of the structure), so a direction of `clone` is always set. If no direction is set, then `clone` will become `clone SE` (which means it will be copied to the south-east of the sign). We recommend you think carefully about placement, pick the direction to copy the structure, and specify it in the command! The following commands can be used to specify the direction:
+The `clone` command is how a structure can be copied to a new location. When cloned, the structure is placed diagonally from the point of the `clone` sign (making the sign a sort of "outside corner" for the structure), so a direction of `clone` is always set. If no direction is set, then `clone` will become `clone SE` (which means it will be copied to the south-east of the sign).
 
-- `clone SE` (copy to the south-east)
-- `clone NE` (copy to the north-east)
-- `clone SW` (copy to the south-west)
-- `clone NW` (copy to the north-west)
+Vertically, the level of the sign is treated as the bottom of the structure, and the bottom layer of the structure will be placed at the same level as the sign, and then go up from there.
 
-The `clone` command copies the new structure with the bottom layer at the level of the `clone` sign, and builds up from there. The orientation of the new structure will be the same as the orientation of the original (north will be north, etc). The Unseen Assistant will start building in the northwest corner of the new structure and builds south from there.
+We recommend you think carefully about placement, pick the direction to copy the structure, and specify it in the command! The following commands can be used to specify the direction:
+
+- `clone SE` (copy to the southeast)
+- `clone NE` (copy to the northeast)
+- `clone SW` (copy to the southwest)
+- `clone NW` (copy to the northwest)
+
+The orientation of the new structure will be the same as the orientation of the original (north will be north, etc). The Unseen Assistant will start building in the northwest corner of the new structure and builds southeast-*ish* from there.
 
 #### How to use the clone sign
 The `clone` sign itself doesn't do anything - once placed, it just kind of sits there. To make it work, you must use it in conjunction with the **Unseen Architect** Magic Pattern. In fact, before you place the `clone` sign, you'll first want to place a chest for the pattern, then place the sign on top of the chest. Here's an example:
