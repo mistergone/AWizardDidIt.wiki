@@ -60,6 +60,8 @@ As with other Magic Patterns, once you're ready to invoke the magic, swing your 
 #### But wait, there's more!
 The chest is there for  an important reason - your Unseen Servant can't just make blocks out of thin air! To make the clone, you'll have to fill the remaining spaces of the chest with the blocks necessary to create the structure. If the chest doesn't have the item the Unseen Assistant needs, you'll get a message about that, and the Unseen Assistant will continue onward.
 
+If you need to fill the chest multiple times, not to worry! You can invoke the magic over and over again, and the items in the **Unseen Architect** pattern are not consumed. And, because the cost in Wizard Power is based on blocks copied, it doesn't cost any more Wizard Power to invoke it multiple times.
+
 If the area where the new structure is to be placed is already full of blocks, the Unseen Assistant will break those blocks (if they don't match the structure) before placing the blocks that should be there. So watch for flying items! This means the Unseen Architect pattern can be used as a rudimentary digging tool, but note that the broken blocks won't be affected by Fortune, Silk Touch, etc, so it might not be how you want to mine!
 
 ### `move`
@@ -67,3 +69,6 @@ If the area where the new structure is to be placed is already full of blocks, t
 
 ## Cost
 Unseen Architect will cost 1 Wizard Power per 100 blocks copied (`clone`d), moved or broken. This is charged up front, so the Unseen Assistant needs the Wizard Power before it can get started.
+
+## A word of warning
+Currently, **Unseen Architect** is good at copying boring old blocks like dirt and cobblestone. When it comes to doors, beds, and other things, it is very bad at copying them. We're still working on figuring out how best to tell the Unseen Assistant what to do with these irregular blocks.
