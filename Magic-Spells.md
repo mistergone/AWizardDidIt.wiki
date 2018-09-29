@@ -26,6 +26,11 @@ By holding either **Rotten Flesh** or **Bone** in your off hand and swinging a *
 ## Incinerate
 By holding one or more **Firework Stars** in your off hand and swinging a **Magic Wand**, you will fling a fiery ball. If the ball makes contact with a living being, it will do considerable damage and set the being on fire.
 
+## Layer Layer
+By holding a **Cobblestone Slab** or a **Sandstone Slab** in your off hand and swinging a **Magic Wand**, you'll invoke **Layer Layer**, which allows you to magically build floors or roofs or... other flat things! The spell uses whatever item is to the right of your **Magic Wand** in your item bar, as long as it's solid. It will take items from out of that stack and place them in a 3-by-3 layer in front of the block on the ground you're pointing at - so the direction you're facing and the block you're targeting are very important to making this spell work correctly.
+
+While holding a **Cobblestone Slab**, all blocks in the 3-by-3 layer will be replaced (and broken, so be careful!). While holding a **Sandstone Slab**, only air will be replaced.
+
 ## Mighty Leap
 By holding one or more **Slime Balls** in your off hand and swinging a **Magic Wand**, you'll invoke **Mighty Leap**, which will let you perform a big jump! If you hold only a single **Slime Ball**, you'll make jump that's bigger than a normal jump. The more **Slime Balls** you hold, the mightier the leap! If you hold a full stack of 64 **Slime Balls**... well, try it out!
 
