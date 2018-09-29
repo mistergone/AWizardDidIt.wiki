@@ -26,6 +26,9 @@ By holding either **Rotten Flesh** or **Bone** in your off hand and swinging a *
 ## Incinerate
 By holding one or more **Firework Stars** in your off hand and swinging a **Magic Wand**, you will fling a fiery ball. If the ball makes contact with a living being, it will do considerable damage and set the being on fire.
 
+## Lamplighter
+By holding **Torches** in your off hand, standing on a **Torch** placed on the ground, and swinging a **Magic Wand**, you will light the darkness! This spell finds the nearest spot dark enough to allow monsters to spawn and places a torch from your off hand onto that spot! It's not an efficient way to place torches, but it's a great way to find those sneaky dark spots that keep spawning creepers!
+
 ## Layer Layer
 By holding a **Cobblestone Slab** or a **Sandstone Slab** in your off hand and swinging a **Magic Wand**, you'll invoke **Layer Layer**, which allows you to magically build floors or roofs or... other flat things! The spell uses whatever item is to the right of your **Magic Wand** in your item bar, as long as it's solid. It will take items from out of that stack and place them in a 3-by-3 layer in front of the block on the ground you're pointing at - so the direction you're facing and the block you're targeting are very important to making this spell work correctly.
 
