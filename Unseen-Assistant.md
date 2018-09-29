@@ -55,7 +55,7 @@ When you invoke the **Unseen Architect** magic pattern, it will check the block 
 
 <img src="https://mistergone.github.io/AWizardDidIt/img/unseen-architect-pattern.png" alt="Unseen Architect Magic Pattern" width="600">
 
-As with other Magic Patterns, once you're ready to invoke the magic, swing your **Magic Wand** at the chest!
+That's **Soul Sand**, **Glowstone Dust**, and a **Glistening Melon** in the center. As with other Magic Patterns, once you're ready to invoke the magic, swing your **Magic Wand** at the chest!
 
 #### But wait, there's more!
 The chest is there for  an important reason - your Unseen Servant can't just make blocks out of thin air! To make the clone, you'll have to fill the remaining spaces of the chest with the blocks necessary to create the structure. If the chest doesn't have the item the Unseen Assistant needs, you'll get a message about that, and the Unseen Assistant will continue to build what it can.
