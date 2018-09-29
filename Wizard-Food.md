@@ -5,12 +5,12 @@
 # Cockatrice Cookies
 ![Cockatrice Cookies Pattern](https://mistergone.github.io/AWizardDidIt/img/cockatrice-cookies-pattern.png)
 
-The pattern for Cockatrice Cookies produces 8 cookies, each of which restores 50 Wizard Points.
+The pattern for Cockatrice Cookies produces 4 cookies, each of which restores 50 Wizard Points.
 
 # Chicken Soup of Souls
 ![Chicken Soup of Souls Pattern](https://mistergone.github.io/AWizardDidIt/img/chicken-soup-of-souls-pattern.png)
 
-The pattern for Chicken Soup of Souls also costs 100 Experience Points to create, and only produces a single soup. However, each Chicken Soup of Souls restores 1000 Wizard Points!
+The pattern for Chicken Soup of Souls also costs 200 Experience Points to create, and only produces a single soup. However, each Chicken Soup of Souls restores 1000 Wizard Points!
 
 # Putrescent Pie
 ![Putrescent Pie Pattern](https://mistergone.github.io/AWizardDidIt/img/putrescent-pie-pattern.png)
@@ -20,4 +20,4 @@ It's disgusting and bad for your health, but each **Putrescent Pie** restores 30
 # Spectral Sushi
 ![Spectral Sushi Pattern](https://mistergone.github.io/AWizardDidIt/img/spectral-sushi-pattern.png)
 
-A strange recipe, this pattern produces 5 Spectral Sushi, each of which restores 75 Wizard Points and may have some unintended side effects.
+A strange recipe, this pattern produces 5 Spectral Sushi, each of which restores 100 Wizard Points and may have some unintended side effects.
