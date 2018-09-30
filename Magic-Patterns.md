@@ -37,7 +37,7 @@ After invoking **Wizard Axe** on the chest, the **Glowstone Dust** will be consu
 ## Wizard Food
 **Wizard Food** turns the items in the chest into special food that restores Wizard Power!
 
-Check out the **[Wizard Food page](https://mistergone.github.io/AWizardDidIt/Magic-Food)** for more information.
+Check out the **[Wizard Food page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Food)** for more information.
 
 ## Wizard Hoe
 A **Wizard Hoe** is an improved version of the normal hoe. While holding the Wizard Hoe in your main hand and seeds (or carrots or potatoes) in your off hand, you can right-click on farmland, and the seeds (or carrots or potatoes) will be planted in every block of farmland in front of you, stretching out to as many as 20 blocks!
