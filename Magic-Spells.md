@@ -4,6 +4,11 @@
 
 Most spells cost some amount of Wizard Power, and that amount is subject to change while the plugin is under development. Currently, Wizard Power comes back when you gain XP. There'll be more ways to gain Wizard Power in the future, so stay tuned.
 
+## Charm Villager
+By holding **Emeralds** in your off hand while swinging a **Magic Wand**, you can invoke **Charm Villager**, which will persuade nearby Villagers to re-open their trades. This spell is cast onto the ground, creating an area of effect (at about a 2-block radius), and any Villager caught in that area will be affected. If that Villager has any trades that are not available (where the max trades has been reached), this spell will make that trade newly available!
+
+Two important notes: First, this spell expends 10 Emeralds from your off hand for each Villager charmed in this way, so be sure you've got a lot of green in your hands! Second, this spell should be used on the ground or another block - if you swing your wand directly at a Villager, you might hit them, and that could make some Iron Golems extremely angry!
+
 ## Cloud Rider
 By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance.
 
@@ -30,9 +35,15 @@ By holding one or more **Firework Stars** in your off hand and swinging a **Magi
 By holding **Torches** in your off hand, standing on a **Torch** placed on the ground, and swinging a **Magic Wand**, you will light the darkness! This spell finds the nearest spot dark enough to allow monsters to spawn and places a torch from your off hand onto that spot! It's not an efficient way to place torches, but it's a great way to find those sneaky dark spots that keep spawning creepers!
 
 ## Layer Layer
-By holding **Cobblestone Slabs** or **Sandstone Slabs** in your off hand and swinging a **Magic Wand**, you'll invoke **Layer Layer**, which allows you to magically build floors or roofs or... other flat things! The spell uses whatever item is to the right of your **Magic Wand** in your item bar, as long as it's solid. It will take items from out of that stack and place them in a 3-by-3 layer (or a 1 block wide, 3 block long layer if you're holding a single slab) in front of the block on the ground you're pointing at - so the direction you're facing and the block you're targeting are very important to making this spell work correctly.
+By holding **Cobblestone Slabs**, **Sandstone Slabs**, **Stone Slabs**, or **Cobblestone Walls** in your off hand and swinging a **Magic Wand**, you'll invoke **Layer Layer**, which allows you to magically build floors and walls! The spell uses whatever item is to the right of your **Magic Wand** in your item bar, as long as it's solid. It will take items from out of that stack and place them based on the item in your off hand.
 
-While holding a **Cobblestone Slab**, all blocks in the 3-by-3 (or 1-by-3) layer will be replaced (and broken, so be careful!). While holding a **Sandstone Slab**, only air will be replaced.
+**Cobblestone Slabs** cause the spell to place a layer of blocks (1 block high) in front of the block you've clicked. If you have a single slab in your off hand, then this layer will be 3 blocks long and 1 block wide. If you have multiple slabs, the layer will be 3 blocks long and 3 blocks wide. These places blocks will replace any blocks currently in that space, breaking the existing blocks. Your facing and the block you click are key to using this spell properly.
+
+**Sandstone Slabs** cause the spell to work much the same as **Cobblestone Slabs**, but rather than replacing the blocks in that space, they will only replace empty (air) blocks.
+
+**Stone Slabs** cause the spell to replace the single block you click with the item to the right of your **Magic Wand**. Unlike the other slabs, this breaks the block much like a *Silk Touch* pick, dropping the block itself in many cases, rather than breaking it. This is useful for easily replacing a single block at a time.
+
+**Cobblestone Walls** cause the spell to build a vertical layer (sometimes called a "wall"). If you hold a single **Cobblestone Wall**, then it will build a wall that is 1 block wide by 3 blocks high by 1 block deep. Multiple **Cobblestone Walls** will cause the spell to build a 3 blocks wide by 3 blocks high by 1 block deep. The wall will be built based on the direction you're facing. If you click the top of a block, the wall will be stacked on top of that block. If you click the side of a block, the wall's bottom layer will replace that block (and those next to it). Note that this mode of **LayerLayer** always breaks and replaces all blocks in its area of effect.
 
 ## Mighty Leap
 By holding one or more **Slime Balls** in your off hand and swinging a **Magic Wand**, you'll invoke **Mighty Leap**, which will let you perform a big jump! If you hold only a single **Slime Ball**, you'll make jump that's bigger than a normal jump. The more **Slime Balls** you hold, the mightier the leap! If you hold a full stack of 64 **Slime Balls**... well, try it out!
