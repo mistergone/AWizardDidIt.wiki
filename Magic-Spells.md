@@ -50,6 +50,8 @@ By holding one or more **Slime Balls** in your off hand and swinging a **Magic W
 
 Lucky for you, **Mighty Leap** comes with protection. When you would take damage from the fall, the spell prevents the damage and drains your Wizard Power. If you don't have enough Wizard Power, though... well, just make sure that doesn't happen!
 
+**Mighty Leap** will throw you in the direction you're facing. If you look up, you'll go up. If you look straight... well, you'll still go up, but less so. If you look down a little bit, you'll still go up quite a bit. But if you really look down - like, at your feet, or nearly at your feet - then the spell will just throw you forward a little bit, which is very useful for safely jumping down from great heights!
+
 **Mighty Leap** costs Wizard Power to use, and the protection from falling damage costs Wizard Power when it occurs. The more damage the fall would cause, the more Wizard Power it costs to protect you!
 
 ## Road to Nowhere
