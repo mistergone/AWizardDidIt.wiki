@@ -1,6 +1,6 @@
 # The Magic Spells
 
-**Magic Spells** are invoked by having a **Reagent** in your off hand while waving (activating) a **Magic Wand** in your main hand. Then, the spell will be let loose!
+**Magic Spells** are invoked by having a **Reagent** in your off hand while waving (left-click, or whatever key you've set to *Attack/Destroy*) a **Magic Wand** in your main hand. Then, the spell will be let loose!
 
 Most spells cost some amount of Wizard Power, and that amount is subject to change while the plugin is under development. Currently, Wizard Power comes back when you gain XP. There'll be more ways to gain Wizard Power in the future, so stay tuned.
 
