@@ -60,6 +60,9 @@ By holding a **Shovel** in your off hand and swinging a **Magic Wand**, you'll i
 ## Rusalka's Touch
 By holding a **Bucket** or **Water Bucket** in your off hand and swinging a **Magic Wand**, you'll invoke **Rusalka's Touch**. If you hold an empty **Bucket** and are targeting water, that water block and several water blocks beyond it will be sucked into oblivion! Of course, given that water flows, they may fill right back in. If you hold a **Water Bucket** and are targeting water (even flowing water), the water will attempt to fill out nearby spaces and even out any flowing water. It may take several uses to make an area of water appear still.
 
+## Terracotta Turner
+By holding **Terracotta** in your off hand and swinging a **Magic Wand**, you'll invoke **Terracotta Turner**, which will rotate any glazed terracotta you're pointing at! Decorating has never been so easy!
+
 ## Thunderhorse
 By holding a **Saddle** in your off hand and swinging a **Magic Wand**, you'll invoke **Thunderhorse**, summoning forth the legendary Thunderhorse and placing yourself on her saddle! You can then ride Thunderhorse as long as you wish. Once you dismount, however, Thunderhorse disappears back from whence she came!
 
