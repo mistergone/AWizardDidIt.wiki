@@ -7,7 +7,7 @@ Most spells cost some amount of Wizard Power, and that amount is subject to chan
 ## Charm Villager
 By holding **Emeralds** in your off hand while swinging a **Magic Wand**, you can invoke **Charm Villager**, which will persuade nearby Villagers to re-open their trades. This spell is cast onto the ground, creating an area of effect (at about a 2-block radius), and any Villager caught in that area will be affected. If that Villager has any trades that are not available (where the max trades has been reached), this spell will make that trade newly available!
 
-Two important notes: First, this spell expends 10 Emeralds from your off hand for each Villager charmed in this way, so be sure you've got a lot of green in your hands! Second, this spell should be used on the ground or another block - if you swing your wand directly at a Villager, you might hit them, and that could make some Iron Golems extremely angry!
+Two important notes: First, this spell expends 2 Emeralds from your off hand for each Villager charmed in this way, so be sure you've got a lot of green in your hands! Second, this spell should be used on the ground or another block - if you swing your wand directly at a Villager, you might hit them, and that could make some Iron Golems extremely angry!
 
 ## Cloud Rider
 By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance.
