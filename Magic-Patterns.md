@@ -24,6 +24,14 @@ Here's the pattern for **Sorting Chest**. Remember, the empty spaces in this ima
 ## Unseen Architect
 By invoking your Unseen Assistant, you can copy or move an existing structure in another location! The mechanics of this are explained fully on the **[Unseen Assistant page](https://mistergone.github.io/AWizardDidIt/Unseen-Assistant)**, including the pattern for **Unseen Architect**.
 
+## Wizard Anvil
+By invoking the **Wizard Anvil**, you can repair items using the very power of your experience! Much like the Mending enchantment, this magic pattern repairs items using Exp... but unlike Mending, Wizard Anvil uses Exp you've already earned (and it's not as efficient as Mending).
+
+Wizard Anvil will look at all the slots in the chest (starting at the top and going left to right) and repair those that are damaged by consuming your Exp - the "damage repair to Exp" ration is 1 to 1. If you don't have enough Exp to fully repair an item, Wizard Anvil will take whatever you have left.
+
+Neither the Glowstone Dust nor the Anvil are consumed by invoking Wizard Anvil. 
+![Wizard Anvil Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-anvil-pattern.png)
+
 ## Wizard Axe
 A **Wizard Axe** is an improved axe which can fell whole trees with a single swing! When breaking a log, the magic of the axe courses up the tree, removing the rest of the logs in the trunk and any leaves adjacent to the trunk!
 Holding Shift when using the **Wizard Axe** will hold in the magic, causing it to work like a normal axe.
