@@ -29,7 +29,7 @@ By invoking the **Wizard Anvil**, you can repair items using the very power of y
 
 Wizard Anvil will look at all the slots in the chest (starting at the top and going left to right) and repair those that are damaged by consuming your Exp - the "damage repair to Exp" ration is 1 to 1. If you don't have enough Exp to fully repair an item, Wizard Anvil will take whatever you have left.
 
-Neither the Glowstone Dust nor the Anvil are consumed by invoking Wizard Anvil. 
+Here's the pattern for Wizard Anvil. Place the items to be repaired in any of the empty slots in the chest! Neither the Glowstone Dust nor the Anvil are consumed by invoking Wizard Anvil. 
 ![Wizard Anvil Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-anvil-pattern.png)
 
 ## Wizard Axe
