@@ -5,7 +5,7 @@
 Most spells cost some amount of Wizard Power, and that amount is subject to change while the plugin is under development. Any values listed below may not be accurate to the latest version.
 
 ## Alf's Action Arrow
-A Wizard has no need of bows! By holding **Arrows** in your off hand while swinging a **Magic Wand**, you can invoke **Alf's Action Arrow**. This will launch an arrow from your off hand into the air in front of you, harming any creatures before you. But what if you're down to your last arrow? In that case, the spell will expend some Wizard Power to conjure an arrow for your use!
+[Added in version 1.1.0] A Wizard has no need of bows! By holding **Arrows** in your off hand while swinging a **Magic Wand**, you can invoke **Alf's Action Arrow**. This will launch an arrow from your off hand into the air in front of you, harming any creatures before you. But what if you're down to your last arrow? In that case, the spell will expend some Wizard Power to conjure an arrow for your use!
 
 **Alf's Action Arrow** is not generally as powerful as a bow. It works against all creatures, but is much more effective against Monsters.
 
@@ -75,4 +75,4 @@ By holding a **Saddle** in your off hand and swinging a **Magic Wand**, you'll i
 By holding a **Phantom Membrane** in your off hand and swinging a **Magic Wand**, you'll invoke **Toll of Madness**, which will cause a monster you're pointing at to attack another nearby monster! What fun!
 
 ## Xomir's Quiver
-A Wizard's quiver is never empty! By holding a **bow** or **crossbow** in your off hand and swinging a **Magic Wand**, you'll invoke **Xomir's Quiver**, which will conjure a bundle of arrows at your location! Never run out of arrows again... unless you run out of Wizard Power, that is...
+[Added in version 1.1.0]  A Wizard's quiver is never empty! By holding a **bow** or **crossbow** in your off hand and swinging a **Magic Wand**, you'll invoke **Xomir's Quiver**, which will conjure a bundle of arrows at your location! Never run out of arrows again... unless you run out of Wizard Power, that is...
