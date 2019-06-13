@@ -15,7 +15,11 @@ By holding **Emeralds** in your off hand while swinging a **Magic Wand**, you ca
 Two important notes: First, this spell expends 2 Emeralds from your off hand for each Villager charmed in this way, so be sure you've got a lot of green in your hands! Second, this spell should be used on the ground or another block - if you swing your wand directly at a Villager, you might hit them, and that could make some Iron Golems extremely angry!
 
 ## Cloud Rider
-By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance.
+By holding a **Feather** in your off hand while swinging a **Magic Wand**, you can invoke **Cloud Rider**, which will launch you into the air. Swing your Magic Wand again in midair to receive a boost of speed and begin gliding! Prepare yourself, because the wind at your back will launch you quite a great distance. This function of Cloud Rider works when the Wizard is on the ground, or swimming with their head above water.
+
+**Note**: Due to the dangers of flying (and server lag), Cloud Rider offers some protection from collision damage to the user.
+
+In addition, when falling, if you swing your **Magic Wand** while holding a **Feather** in your off-hand, you will gain the Slow Fall effect for 10 seconds. (By swinging again, you refresh the effect!)
 
 ## Freeze Over
 By holding **Snow Balls** in your off hand while swinging a **Magic Wand**, you can invoke **Freeze Over**, which will freeze the surface of water (assuming you're pointing your wand at the surface of water).
@@ -41,6 +45,8 @@ By holding **Torches** in your off hand, standing on a **Torch** placed on the g
 
 ## Layer Layer
 By holding **Cobblestone Slabs**, **Sandstone Slabs**, **Stone Slabs**, or **Cobblestone Walls** in your off hand and swinging a **Magic Wand**, you'll invoke **Layer Layer**, which allows you to magically build floors and walls! The spell uses whatever item is to the right of your **Magic Wand** in your item bar, as long as it's solid. It will take items from out of that stack and place them based on the item in your off hand.
+
+If the stack to the right of your **Magic Wand** is emptied by usage of **Layer Layer**, the spell will look through your hot bar (starting at your **Magic Wand** and moving right) for more of the same Material, and it will then move that stack of items into the slot to the right of your **Magic Wand** and continue laying blocks from that stack!
 
 **Cobblestone Slabs** cause the spell to place a layer of blocks (1 block high) in front of the block you've clicked. If you have a single slab in your off hand, then this layer will be 3 blocks long and 1 block wide. If you have multiple slabs, the layer will be 3 blocks long and 3 blocks wide. These places blocks will replace any blocks currently in that space, breaking the existing blocks. Your facing and the block you click are key to using this spell properly.
 
