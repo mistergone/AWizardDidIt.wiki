@@ -51,7 +51,7 @@ To use the clone sign, you only need to hold your **Magic Wand** in your main ha
 
 Below is an example of a clone sign for a project named "Example". Note that the player is facing north, so the space without a chest is in the NorthEast direction (matching where the Unseen Assistant is going to build the project):
 
-<img src="https://mistergone.github.io/AWizardDidIt/img/unseen-architect-clone-chests.png" alt="Unseen Architect sign when done" width="400">
+<img src="https://mistergone.github.io/AWizardDidIt/img/unseen-architect-clone-chests.png" alt="Unseen Architect sign when done" width="600">
 
 The chests are there for  an important reason - your Unseen Servant can't just make blocks out of thin air! To make the clone, you'll have to fill the chests with the blocks necessary to create the structure. If the chests don't have the item the Unseen Assistant needs, you'll get a message about that, and the Unseen Assistant will continue to build what it can.
 
