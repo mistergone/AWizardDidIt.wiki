@@ -49,7 +49,7 @@ The orientation of the new structure will be the same as the orientation of the 
 #### How to use the clone sign
 To use the clone sign, you only need to hold your **Magic Wand** in your main hand and hit the clone sign. **But wait, don't do that yet!** Unseen Architect needs to use chests when building your project. These chests can be placed in the spaces horizontally surrounding the sign, **EXCEPT** for the single space that exists inside the working area! So, if your clone command is "Clone NE", the Unseen Architect won't look in the space NE of the sign for a chest (and will likely destroy any chest there when cloning the project!).
 
-Below is an example of a clone sign for a project named "ExampleProject." Note that the player is facing north, so the space without a chest is in the NorthEast direction (matching where the Unseen Assistant is going to build the project):
+Below is an example of a clone sign for a project named "Example". Note that the player is facing north, so the space without a chest is in the NorthEast direction (matching where the Unseen Assistant is going to build the project):
 
 <img src="https://mistergone.github.io/AWizardDidIt/img/unseen-architect-clone-chests.png" alt="Unseen Architect sign when done" width="400">
 
