@@ -21,9 +21,6 @@ Those chests are ready to have items sorted into them!
 Here's the pattern for **Sorting Chest**. Remember, the empty spaces in this image can be filled with the items you'd like to be sorted!
 ![Sorting Chest Pattern](https://mistergone.github.io/AWizardDidIt/img/sorting-chest-pattern.png)
 
-## Unseen Architect
-By invoking your Unseen Assistant, you can copy or move an existing structure in another location! The mechanics of this are explained fully on the **[Unseen Assistant page](https://mistergone.github.io/AWizardDidIt/Unseen-Assistant)**, including the pattern for **Unseen Architect**.
-
 ## Wizard Anvil
 By invoking the **Wizard Anvil**, you can repair items using the very power of your experience! Much like the Mending enchantment, this magic pattern repairs items using Exp... but unlike Mending, Wizard Anvil uses Exp you've already earned (and it's not as efficient as Mending).
 
