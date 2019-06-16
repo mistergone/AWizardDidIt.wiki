@@ -35,7 +35,7 @@ These two commands will define the signs that outline the structure that will be
 ### `clone`
 The `clone` command is how a structure can be copied to a new location. When cloned, the structure is placed diagonally from the point of the `clone` sign (making the sign a sort of "outside corner" for the structure), so a direction of `clone` is always set. If no direction is set, then `clone` will become `clone SE` (which means it will be copied to the south-east of the sign).
 
-Vertically, the level of the sign is treated as the bottom of the structure, and the bottom layer of the structure will be placed at the same level as the sign, and then go up from there.
+Vertically, the level of the sign is treated as the bottom of the structure, thus the bottom layer of the structure will be placed at the same level as the sign, and then go up from there.
 
 We recommend you think carefully about placement, pick the direction to copy the structure, and specify it in the command! The following commands can be used to specify the direction:
 
@@ -47,20 +47,15 @@ We recommend you think carefully about placement, pick the direction to copy the
 The orientation of the new structure will be the same as the orientation of the original (north will be north, etc). The Unseen Assistant will start building in the northwest corner of the new structure and builds southeast-*ish* from there.
 
 #### How to use the clone sign
-The `clone` sign itself doesn't do anything - once placed, it just kind of sits there. To make it work, you must use it in conjunction with the **Unseen Architect** Magic Pattern. In fact, before you place the `clone` sign, you'll first want to place a chest for the pattern, then place the sign on top of the chest. Here's an example:
+To use the clone sign, you only need to hold your **Magic Wand** in your main hand and hit the clone sign. **But wait, don't do that yet!** Unseen Architect needs to use chests when building your project. These chests can be placed in the spaces horizontally surrounding the sign, **EXCEPT** for the single space that exists inside the working area! So, if your clone command is "Clone NE", the Unseen Architect won't look in the space NE of the sign for a chest (and will likely destroy any chest there when cloning the project!).
 
-<img src="https://mistergone.github.io/AWizardDidIt/img/unseen-architect-clone-sign.png" alt="Unseen Architect clone sign example" width="300">
+Below is an example of a clone sign for a project named "ExampleProject." Note that the player is facing north, so the space without a chest is in the NorthEast direction (matching where the Unseen Assistant is going to build the project):
 
-When you invoke the **Unseen Architect** magic pattern, it will check the block above it to see if there's an appropriate `clone` sign and use that to tell the Unseen Assistant what to do. Here's the pattern to place in the chest:
+<img src="https://mistergone.github.io/AWizardDidIt/img/unseen-architect-clone-sign.png" alt="Unseen Architect sign when done" width="400">
 
-<img src="https://mistergone.github.io/AWizardDidIt/img/unseen-architect-pattern.png" alt="Unseen Architect Magic Pattern" width="600">
+The chests are there for  an important reason - your Unseen Servant can't just make blocks out of thin air! To make the clone, you'll have to fill the chests with the blocks necessary to create the structure. If the chests don't have the item the Unseen Assistant needs, you'll get a message about that, and the Unseen Assistant will continue to build what it can.
 
-That's **Soul Sand**, **Glowstone Dust**, and a **Glistening Melon** in the center. As with other Magic Patterns, once you're ready to invoke the magic, swing your **Magic Wand** at the chest!
-
-#### But wait, there's more!
-The chest is there for  an important reason - your Unseen Servant can't just make blocks out of thin air! To make the clone, you'll have to fill the remaining spaces of the chest with the blocks necessary to create the structure. If the chest doesn't have the item the Unseen Assistant needs, you'll get a message about that, and the Unseen Assistant will continue to build what it can.
-
-If you need to fill the chest multiple times, not to worry! You can invoke the magic over and over again, and the items in the **Unseen Architect** pattern are not consumed. And, because the cost in Wizard Power is based on blocks copied, it doesn't cost any more Wizard Power to invoke it multiple times.
+If you need to fill the chests multiple times, not to worry! You can invoke the magic over and over again. And, because the cost in Wizard Power is based on blocks copied, it doesn't cost any more Wizard Power to invoke it multiple times.
 
 If the area where the new structure is to be placed is already full of blocks, the Unseen Assistant will break those blocks (if they don't match the structure) before placing the blocks that should be there. So watch for flying items! This means the Unseen Architect pattern can be used as a rudimentary digging tool, but note that the broken blocks won't be affected by Fortune, Silk Touch, etc, so it might not be how you want to mine!
 
@@ -68,7 +63,7 @@ If the area where the new structure is to be placed is already full of blocks, t
 *The `move` command is not yet implemented.*
 
 ## Cost
-Unseen Architect will cost 1 Wizard Power per 100 blocks copied (`clone`d), moved or broken. This is charged up front, so the Unseen Assistant needs the Wizard Power before it can get started.
+Unseen Architect will cost 1 Wizard Power per 100 blocks copied (`clone`d), moved or broken. This is charged up front, so the Unseen Assistant needs the Wizard Power before it will copy, move, or break a block.
 
 ## A word of warning
 Currently, **Unseen Architect** is good at copying boring old blocks like dirt and cobblestone. When it comes to doors, beds, and other things, it is very bad at copying them. We're still working on figuring out how best to tell the Unseen Assistant what to do with these irregular blocks.
