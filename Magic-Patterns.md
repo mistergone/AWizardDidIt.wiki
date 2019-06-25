@@ -1,4 +1,4 @@
-# The Magic Patterns
+# The Magic Patterns (aka Magic Chests)
 Magic Patterns can be placed in chests to invoke magical effects. By placing the pattern in the chest, then swinging a **Magic Wand** at the chest, the magic is invoked!
 
 Please note that all patterns must be placed in the nine squares on left side of the inventory of a single chest, and each stack must contain only one of the item.
