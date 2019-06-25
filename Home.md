@@ -1,6 +1,11 @@
 # A Wizard Did It!
 _A Minecraft (Spigot) Plugin That Makes Magic Happen!_
 
+# Installation
+In the [Releases section](https://github.com/mistergone/AWizardDidIt/releases), you can find the `.jar` file for the plugin. If you run a Bukkit/Spigot server, you can drop this `.jar` file into the `plugins` folder, start up your server, and start the Wizardry!
+
+(AWizardDidIt is not being developed for single player mode or servers other than Bukkit/Spigot. Sorry!)
+
 # How it works…
 With **AWizardDidIt**, the players can become the powerful wizards who can wield great sorcery and ruin all kinds of stuff. With a **Magic Wand**, anything is possible!
 
