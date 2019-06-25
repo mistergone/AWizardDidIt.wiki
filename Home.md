@@ -9,10 +9,11 @@ In the [Releases section](https://github.com/mistergone/AWizardDidIt/releases), 
 # How it works…
 With **AWizardDidIt**, the players can become the powerful wizards who can wield great sorcery and ruin all kinds of stuff. With a **Magic Wand**, anything is possible!
 
-**AWizardDidIt** works in three ways:
-- **Magic Chests**, which are… well, just chests where certain items are put in certain patterns and then magic happens as a result.
+**AWizardDidIt** works in several ways:
 - **Magic Wands**, which can enact spells when an item is held in the off-hand
+- **Magic Chests**, which are… well, just chests where certain items are put in certain patterns and then magic happens as a result.
 - **Magic Tools**, which are empowered to work better than their normal counterparts
+- **Magic Signs**, enhanced signs which allow special magic to be performed
 
 Some of these are also fueled by **Wizard Power**, a resource which is spent to enact magical effects.
 
