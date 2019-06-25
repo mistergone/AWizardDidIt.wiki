@@ -11,9 +11,9 @@ With **AWizardDidIt**, the players can become the powerful wizards who can wield
 
 **AWizardDidIt** works in several ways:
 - **Magic Wands**, which can enact spells when an item is held in the off-hand
-- **Magic Chests**, which are… well, just chests where certain items are put in certain patterns and then magic happens as a result.
-- **Magic Tools**, which are empowered to work better than their normal counterparts
-- **Magic Signs**, enhanced signs which allow special magic to be performed
+- **[Magic Chests](../Magic-Patterns)**, which are… well, just chests where certain items are put in certain patterns and then magic happens as a result.
+- **[Magic Tools](../Magic-Tools)**, which are empowered to work better than their normal counterparts
+- **[Magic Signs](../Magic-Signs)**, enhanced signs which allow special magic to be performed
 
 Some of these are also fueled by **Wizard Power**, a resource which is spent to enact magical effects.
 
