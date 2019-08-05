@@ -1,3 +1,6 @@
+# **IMPORTANT NOTE**
+## Wizard Food is deprecated, and will be removed in version 1.3.0! We recommend you do not use Wizard Food! The features of Wizard Food will be replaced with other methods of Wizard Power recovery.
+
 **Wizard Food** restores Wizard Power in addition to the normal effects of food. But it requires some amount of gathering and tedium to create Wizard Food!
 
 **Wizard Food** is crafted in a chest, and works just like other [Magic Patterns](https://github.com/mistergone/AWizardDidIt/wiki/Magic-Patterns) - place the items in the proper slots, then wave your **Magic Wand** at the chest! In the case of **Wizard Food**, the item will be summoned forth directly on top of you!
