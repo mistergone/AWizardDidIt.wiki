@@ -47,7 +47,7 @@ After invoking **Wizard Sword** on the chest, the **Glowstone Dust** will be con
 
 
 ## Wizard Trident
-A **Wizard Trident** is an improved trident with a few magical features! Note that each feature costs a varying amount of Wizard Power.
+A **Wizard Trident** is an improved trident with a few magical features. Note that each feature costs a varying amount of Wizard Power.
 
 **Wizard Trident** has different modes. By holding the **Wizard Trident** in your main hand and a **Magic Wand** in your off hand, then right-clicking, you will cycle between the modes. The modes are:
 - **Normal** - The trident will act as a normal trident.
