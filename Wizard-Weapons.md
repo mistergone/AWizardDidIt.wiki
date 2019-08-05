@@ -12,7 +12,7 @@ A **Wizard Bow** is an improved bow with a few magical features! Note that each 
 
 Here’s the pattern for **Wizard Bow**:
 
-![Wizard Bow Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-bow-pattern.png)
+![Wizard Bow Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-bow-pattern.png?d=1)
 
 After invoking **Wizard Bow** on the chest, the **Glowstone Dust** will be consumed.
 
@@ -27,7 +27,7 @@ A **Wizard Crossbow** is an improved crossbow that can fire magical bolts! Note 
 
 Here’s the pattern for **Wizard Crossbow**:
 
-![Wizard Crossbow Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-crossbow-pattern.png)
+![Wizard Crossbow Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-crossbow-pattern.png?d=1)
 
 After invoking **Wizard Crossbow** on the chest, the **Glowstone Dust** will be consumed.
 
@@ -41,7 +41,7 @@ A **Wizard Sword** is an improved sword with a few magical features! Note that e
 
 Here’s the pattern for **Wizard Sword**:
 
-![Wizard Sword Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-sword-pattern.png)
+![Wizard Sword Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-sword-pattern.png?d=1)
 
 After invoking **Wizard Sword** on the chest, the **Glowstone Dust** will be consumed.
 
@@ -58,6 +58,6 @@ A **Wizard Trident** is an improved trident with a few magical features. Note th
 
 Here’s the pattern for **Wizard Trident**:
 
-![Wizard Trident Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-trident-pattern.png)
+![Wizard Trident Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-trident-pattern.png?d=1)
 
 After invoking **Wizard Trident** on the chest, the **Glowstone Dust** will be consumed.
