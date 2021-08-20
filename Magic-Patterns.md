@@ -32,9 +32,6 @@ Here's the pattern for Wizard Anvil. Place the items to be repaired in any of th
 ## Wizard Axe
 A **Wizard Axe** is a Magic Pattern that creates an enhanced axe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-axe)
 
-## Wizard Food
-**Wizard Food** is being removed in version 1.3.0 of AWizardDidIt. As such, it has been deprecated and we recommend you don't make any more Wizard Food.
-
 ## Wizard Hoe
 A **Wizard Hoe** is a Magic Pattern that creates an enhanced hoe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-hoe)
 
