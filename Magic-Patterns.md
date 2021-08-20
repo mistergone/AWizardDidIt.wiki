@@ -3,6 +3,18 @@ Magic Patterns can be placed in chests to invoke magical effects. By placing the
 
 Please note that all patterns must be placed in the nine squares on left side of the inventory of a single chest, and each stack must contain only one of the item.
 
+## Enchant Axe
+**Enchant Axe** is a Magic Pattern that creates a **Wizard Axe** - an enhanced axe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-axe)
+
+## Enchant Hoe
+A **Enchant Hoe** is a Magic Pattern that creates a **Wizard Hoe** - an enhanced hoe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-hoe)
+
+## Enchant Pick
+**Enchant Pick** is a Magic Pattern that creates a **Wizard Pick** - an enhanced pick for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-pick)
+
+## Enchant Shovel
+**Enchant Shovel** is a Magic Pattern that creates a **Wizard Shovel** - an enhanced shovel for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-shovel)
+
 ## Font of Power
 **Font of Power** restores Wizard Power by consuming **Glowstone Dust**. The pattern of 8 **Glowstone Dust** will restore 100 Wizard Power.
 
@@ -29,14 +41,4 @@ Wizard Anvil will look at all the slots in the chest (starting at the top and go
 Here's the pattern for Wizard Anvil. Place the items to be repaired in any of the empty slots in the chest! Neither the Glowstone Dust nor the Anvil are consumed by invoking Wizard Anvil. 
 ![Wizard Anvil Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-anvil-pattern.png)
 
-## Wizard Axe
-A **Wizard Axe** is a Magic Pattern that creates an enhanced axe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-axe)
 
-## Wizard Hoe
-A **Wizard Hoe** is a Magic Pattern that creates an enhanced hoe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-hoe)
-
-## Wizard Pick
-A **Wizard Pick** is a Magic Pattern that creates an enhanced pick for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-pick)
-
-## Wizard Shovel
-A **Wizard Shovel** is a Magic Pattern that creates an enhanced shovel for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-shovel)
