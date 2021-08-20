@@ -6,8 +6,26 @@ Please note that all patterns must be placed in the nine squares on left side of
 ## Enchant Axe
 **Enchant Axe** is a Magic Pattern that creates a **Wizard Axe** - an enhanced axe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-axe)
 
+## Enchant Boots
+**Enchant Boots** is a Magic Pattern that creates a **Wizard Boots** - enhanced boots for Wizards! For now, this offers "death protection" (see [Death and Wizardry](https://github.com/mistergone/AWizardDidIt/wiki/Death-and-Wizardry)), but we plan to add more features in the future.
+
+## Enchant Bow
+**Enchant Bow** is a Magic Pattern that creates a **Wizard Bow** - an enhanced bow for Wizards! [Find out more on the "Wizard Weapons" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Weapons#wizard-bow).
+
+## Enchant Chestplate
+**Enchant Chestplate** is a Magic Pattern that creates a **Wizard Chestplate** - an enhanced chestplate for Wizards! For now, this offers "death protection" (see [Death and Wizardry](https://github.com/mistergone/AWizardDidIt/wiki/Death-and-Wizardry)), but we plan to add more features in the future.
+
+## Enchant Crossbow
+**Enchant Crossbow** is a Magic Pattern that creates a **Wizard Crossbow** - an enhanced crossbow for Wizards! [Find out more on the "Wizard Weapons" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Weapons#wizard-crossbow).
+
+## Enchant Helmet
+**Enchant Helmet** is a Magic Pattern that creates a **Wizard Helmet** - an enhanced helmet for Wizards! For now, this offers "death protection" (see [Death and Wizardry](https://github.com/mistergone/AWizardDidIt/wiki/Death-and-Wizardry)), but we plan to add more features in the future.
+
 ## Enchant Hoe
 A **Enchant Hoe** is a Magic Pattern that creates a **Wizard Hoe** - an enhanced hoe for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-hoe)
+
+## Enchant Leggings
+**Enchant Leggings** is a Magic Pattern that creates a **Wizard Leggings** - enhanced leggings for Wizards! For now, this offers "death protection" (see [Death and Wizardry](https://github.com/mistergone/AWizardDidIt/wiki/Death-and-Wizardry)), but we plan to add more features in the future.
 
 ## Enchant Pick
 **Enchant Pick** is a Magic Pattern that creates a **Wizard Pick** - an enhanced pick for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-pick)
@@ -15,23 +33,11 @@ A **Enchant Hoe** is a Magic Pattern that creates a **Wizard Hoe** - an enhanced
 ## Enchant Shovel
 **Enchant Shovel** is a Magic Pattern that creates a **Wizard Shovel** - an enhanced shovel for Wizards! [Find out more on the "Wizard Tools" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Tools#wizard-shovel)
 
-## Font of Power
-**Font of Power** restores Wizard Power by consuming **Glowstone Dust**. The pattern of 8 **Glowstone Dust** will restore 100 Wizard Power.
+## Enchant Sword
+**Enchant Sword** is a Magic Pattern that creates a **Wizard Sword** - an enhanced sword for Wizards! [Find out more on the "Wizard Weapons" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Weapons#wizard-sword).
 
-![Font of Power Pattern](https://mistergone.github.io/AWizardDidIt/img/font-of-power-pattern.png)
-
-## Sorting Chest
-**Sorting Chest** can sort all those piles of items into nearby chests! When using the pattern, you can fill the remaining 18 spaces in the chest (those spaces not taken up by the pattern) with any items you want to be sorted and stored.
-
-When you invoke **Sorting Chest**, the magic of the chest looks at all blocks within a horizontal radius of 20 blocks and a vertical radius of 10 blocks. To sort items, though, you must tell the magic where to put items. By placing a **Chest**, then placing an **Item Frame** in the space directly above it, you let the magic know to place items in that **Chest** if they match the item in the **Item Frame**
-
-If that sounds confusing, check out this example:
-![Sorting Chest Example](https://mistergone.github.io/AWizardDidIt/img/sorting-chest-example.png)
-
-Those chests are ready to have items sorted into them!
-
-Here's the pattern for **Sorting Chest**. Remember, the empty spaces in this image can be filled with the items you'd like to be sorted!
-![Sorting Chest Pattern](https://mistergone.github.io/AWizardDidIt/img/sorting-chest-pattern.png)
+## Enchant Trident
+**Enchant Trident** is a Magic Pattern that creates a **Wizard Trident** - an enhanced trident for Wizards! [Find out more on the "Wizard Weapons" page](https://github.com/mistergone/AWizardDidIt/wiki/Wizard-Weapons#wizard-trident).
 
 ## Wizard Anvil
 By invoking the **Wizard Anvil**, you can repair items using the very power of your experience! Much like the Mending enchantment, this magic pattern repairs items using Exp... but unlike Mending, Wizard Anvil uses Exp you've already earned (and it's not as efficient as Mending).
@@ -40,5 +46,10 @@ Wizard Anvil will look at all the slots in the chest (starting at the top and go
 
 Here's the pattern for Wizard Anvil. Place the items to be repaired in any of the empty slots in the chest! Neither the Glowstone Dust nor the Anvil are consumed by invoking Wizard Anvil. 
 ![Wizard Anvil Pattern](https://mistergone.github.io/AWizardDidIt/img/wizard-anvil-pattern.png)
+
+## Wizard Transmute
+By invoking **Wizard Transmute**, you can turn items into other items! The pattern is simple - a **gold ingot** in the center, and the item to be transmuted placed directly above it. But note - to transmute items, the chest **must be** placed on top of a gold block! Transmutation is, after all, a powerful kind of magic!
+
+Many things can be transmuted, such as weapons, tools, armor, rotten flesh, cobblestone, and bone meal. Try it out and see!
 
 
