@@ -33,6 +33,3 @@ From the other side, the Wizard Passage also works! The image below is the same 
 ![Wizard Passage Example 2](https://mistergone.github.io/AWizardDidIt/img/wizard-passage-diagram-2.png)
 
 To make a less secretive Wizard Passage, place a `[WizardPassage]` sign on each side both pointing toward the same passage. When hit with a wand, both signs will activate (to prevent wizardry accidents).
-
-## Unseen Architect
-[Changed to a MagicSign in 1.2.0] By invoking your Unseen Assistant, you can copy or move an existing structure in another location! The mechanics of this are explained fully on the **[Unseen Assistant page](https://mistergone.github.io/AWizardDidIt/Unseen-Assistant)**, including the pattern for **Unseen Architect**.
