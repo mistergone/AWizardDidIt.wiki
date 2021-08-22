@@ -19,7 +19,12 @@ By holding a **Feather** in your off hand while swinging a **Magic Wand**, you c
 
 **Note**: Due to the dangers of flying (and server lag), Cloud Rider offers some protection from collision damage to the user.
 
+### Cloud Rider for slow falling
+
 In addition, when falling, if you swing your **Magic Wand** while holding a **Feather** in your off-hand, you will gain the Slow Fall effect for 10 seconds. (By swinging again, you refresh the effect!)
+
+### Wave Rider
+When you're in a boat, holding a **Feather** will invoke **Wave Rider**, which propels the boat forward constantly at high speed! Swinging your wand again causes the boat to jump into the air! To end Wave Rider, simply take the Magic Wand out of your hand (or switch to another item). Exiting the boat will also end the spell.
 
 ## Freeze Over
 By holding **Snow Balls** in your off hand while swinging a **Magic Wand**, you can invoke **Freeze Over**, which will freeze the surface of water (assuming you're pointing your wand at the surface of water).
